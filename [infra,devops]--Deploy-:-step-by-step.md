@@ -5,3 +5,7 @@
 5. test the docker-image locally by running `docker-compose.local.yml`
 6. run `docker push`
 7. Production ...
+
+# Dockerfile
+the dockerfile fetches the code from github.com-repo (Naturhistoriska/swedishbirdrecoveries)
+1. RUN sudo su - -c "R -e \"devtools::install_github('Naturhistoriska/swedishbirdrecoveries')\"" 
