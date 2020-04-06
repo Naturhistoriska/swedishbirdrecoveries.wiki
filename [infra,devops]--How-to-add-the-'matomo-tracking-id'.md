@@ -1,3 +1,6 @@
+# The Matomo Software
+https://matomo.org/
+
 # Matomo tracking-id
 
 1. fetch the tracking-id and javascript.snippet from matomo.
