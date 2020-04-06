@@ -7,5 +7,15 @@
 7. Production ...
 
 # Dockerfile
+
+## using the 'master'-branch
 the dockerfile fetches the code from github.com-repo (Naturhistoriska/swedishbirdrecoveries)
 1. `RUN sudo su - -c "R -e \"devtools::install_github('Naturhistoriska/swedishbirdrecoveries')\"" `
+
+## using 'antoher'-branch ?
+1. RUN sudo su - -c "R -e \"devtools::install_github('Naturhistoriska/swedishbirdrecoveries', ref = 'branchname')\""`
+
+
+ref = 'master' 
+
+
