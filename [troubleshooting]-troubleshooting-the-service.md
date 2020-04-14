@@ -35,6 +35,8 @@ The root-user runs the following script at 04:00 <p>
 1. /home/ingierli/repo/swedishbirdrecoveries/docker-compose/bin/refresh-swedishbirdrecoveries.sh
 2. creates the log : refresh-swedishbirdrecoveries.log
 
+So a 'smell' is, if you cannot find a log `refresh-swedishbirdrecoveries.log` with a datestamp from today, then the script did not run for some reason .... 
+
 ***
 1. run the command `sudo service cron status `
 2. Look for  line : `Active: active (running) since Mon 2020-03-16 17:06:51 CET; 4 weeks 0 days ago`
