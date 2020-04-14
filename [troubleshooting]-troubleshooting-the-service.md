@@ -98,7 +98,8 @@ Execution halted
 shiny
 ```
 
-## hot fix for the update script
+## hot fix for the update script 
+The update_data.R is dependent on the dbplyr-package , which is not installed <p>
 
 1. docker exec -it shiny bash
 2. R
