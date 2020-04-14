@@ -45,7 +45,7 @@ The root-user runs the following script at 04:00 <p>
 1. /home/ingierli/repo/swedishbirdrecoveries/docker-compose/bin/refresh-swedishbirdrecoveries.sh
 2. creates the log : refresh-swedishbirdrecoveries.log
 
-So a 'smell' is, if you cannot find a log `refresh-swedishbirdrecoveries.log` with a datestamp from today, then the script did not run for some reason .... 
+So a **'smell'** is: if you cannot find a log `refresh-swedishbirdrecoveries.log` with a datestamp from today, then the script did not run for some reason .... 
 
 ***
 1. run the command `sudo service cron status `
@@ -93,3 +93,11 @@ Backtrace:
  5.         └─dplyr:::glubort(...)
 Execution halted
 shiny
+
+## hot fix for the update script
+
+1. docker exec -it shiny bash
+2. R
+3. > install.packages("dplyr") 
+
+***
