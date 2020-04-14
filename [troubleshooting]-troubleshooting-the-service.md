@@ -100,7 +100,42 @@ shiny
 
 1. docker exec -it shiny bash
 2. R
-3. > install.packages("dplyr") 
+3. \> install.packages("dbplyr")
+4. q();
+5. Rscript /usr/local/lib/R/site-library/swedishbirdrecoveries/exec/update_data.R
+6. exit
+7. docker restart shiny
+
+
+***
+**after running step (5) 
+```
+Last update was2017-11-13
+Update needed, getting remote data...
+Downloading updated dataset from http://fagel3.nrm.se/fagel/aterfynd/SQLDataExport.csv into /tmp/recoveries.csv
+trying URL 'http://fagel3.nrm.se/fagel/aterfynd/SQLDataExport.csv'
+Content type 'text/csv' length 78682933 bytes (75.0 MB)
+==================================================
+downloaded 75.0 MB
+
+Warning: 2 parsing failures.
+  row col   expected actual                  file
+17461 FKD an integer   REL- '/tmp/recoveries.csv'
+17462 FKD an integer   REL- '/tmp/recoveries.csv'
+
+Parsed with column specification:
+cols(
+  colname = col_character(),
+  desc_swe = col_character(),
+  desc_eng = col_character()
+)
+Logging update with timestamp
+Done updating/usr/local/lib/R/site-library/swedishbirdrecoveries/extdata/sbr.db
+Warning message:
+Missing values are always removed in SQL.
+Use `MAX(x, na.rm = TRUE)` to silence this warning
+This warning is displayed only once per session.
+```
 
 ***
 
