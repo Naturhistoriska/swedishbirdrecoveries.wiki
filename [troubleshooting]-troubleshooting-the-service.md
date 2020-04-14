@@ -32,7 +32,7 @@ shiny           /usr/bin/shiny-server.sh         Up      3838/tcp
 ### cron status
 
 1. run the command `sudo service cron status `
-2. Look for `Active: active (running) since Mon 2020-03-16 17:06:51 CET; 4 weeks 0 days ago`
+2. Look for  line : `Active: active (running) since Mon 2020-03-16 17:06:51 CET; 4 weeks 0 days ago`
 
 ```
 ● cron.service - Regular background program processing daemon
