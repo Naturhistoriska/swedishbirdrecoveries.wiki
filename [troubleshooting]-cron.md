@@ -5,7 +5,7 @@
 
 ## Is the service up and running ?
 
-Running `make ps` should give 
+Running `make ps` should give the following
 ```
 docker-compose -f docker-compose.prod.yml ps
     Name                   Command               State                    Ports                  
@@ -13,6 +13,8 @@ docker-compose -f docker-compose.prod.yml ps
 jwilder-proxy   /app/docker-entrypoint.sh  ...   Up      0.0.0.0:443->443/tcp, 0.0.0.0:80->80/tcp
 shiny           /usr/bin/shiny-server.sh         Up      3838/tcp
 ```
+
+**That says that both services have the 'State' 'Up'**
 
 ## Check the logs for the service
 
