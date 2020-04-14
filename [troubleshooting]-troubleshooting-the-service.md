@@ -1,5 +1,7 @@
 # Troubleshoot the service
 
+2020-04-14: Machine OS = Ubuntu 18.04.4 LTS (Codename = bionic)
+
 1. /home/ingierli/repo/swedishbirdrecoveries/docker-compose
 
 
