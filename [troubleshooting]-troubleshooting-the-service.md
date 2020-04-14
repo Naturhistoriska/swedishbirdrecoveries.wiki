@@ -29,7 +29,10 @@ shiny           /usr/bin/shiny-server.sh         Up      3838/tcp
 
 ## cron and the update script
 
-## update script
+##  The update script
+
+** refresh-swedishbirdrecoveries.sh** 
+
 ```
 #!/bin/bash
 
@@ -41,15 +44,16 @@ docker restart shiny
 
 ### cron jobs and cron status
 
-The root-user runs the following script at 04:00 <p>
+The root-user runs the following script at 04:00 (se `su crontab -l`) <p>
 1. /home/ingierli/repo/swedishbirdrecoveries/docker-compose/bin/refresh-swedishbirdrecoveries.sh
 2. creates the log : refresh-swedishbirdrecoveries.log
 
 So a **'smell'** is: if you cannot find a log `refresh-swedishbirdrecoveries.log` with a datestamp from today, then the script did not run for some reason .... 
 
 ***
-1. run the command `sudo service cron status `
-2. Look for  line : `Active: active (running) since Mon 2020-03-16 17:06:51 CET; 4 weeks 0 days ago`
+1. Is the cron-deamon service running ?
+2. run the command `sudo service cron status`
+3. Look for  line : `Active: active (running) since Mon 2020-03-16 17:06:51 CET; 4 weeks 0 days ago`
 
 ```
 ● cron.service - Regular background program processing daemon
@@ -71,14 +75,12 @@ Apr 14 15:17:01 nrmbirdringing CRON[10848]: pam_unix(cron:session): session clos
 Apr 14 16:17:02 nrmbirdringing CRON[11111]: pam_unix(cron:session): session opened for user root by (uid=0)
 Apr 14 16:17:02 nrmbirdringing CRON[11112]: (root) CMD (   cd / && run-parts --report /etc/cron.hourly)
 Apr 14 16:17:02 nrmbirdringing CRON[11111]: pam_unix(cron:session): session closed for user root
-
-
 ```
 
 
 # Common error
 
-## Running the refresh-swedishbirdrecoveries.sh-script
+## Error with the -> Running the refresh-swedishbirdrecoveries.sh-script
 
 ```
 To try out the bundled shiny web application examples:
@@ -108,7 +110,9 @@ shiny
 
 
 ***
-**after running step (5) 
+
+**after running step (5)***
+
 ```
 Last update was2017-11-13
 Update needed, getting remote data...
