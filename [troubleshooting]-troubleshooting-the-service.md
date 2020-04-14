@@ -27,7 +27,17 @@ shiny           /usr/bin/shiny-server.sh         Up      3838/tcp
 `make logs proxy`
 
 
-## cron
+## cron and the update script
+
+## update script
+```
+#!/bin/bash
+
+docker exec shiny \
+Rscript /usr/local/lib/R/site-library/swedishbirdrecoveries/exec/update_data.R
+
+docker restart shiny
+```
 
 ### cron jobs and cron status
 
