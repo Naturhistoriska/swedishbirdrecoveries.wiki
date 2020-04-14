@@ -105,8 +105,8 @@ shiny
 3. \> install.packages("dbplyr")
 4. q();
 5. Rscript /usr/local/lib/R/site-library/swedishbirdrecoveries/exec/update_data.R
-6. exit
-7. docker restart shiny
+6. exit (exit the container) 
+7. **docker restart shiny**
 
 
 ***
