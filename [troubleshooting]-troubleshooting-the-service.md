@@ -80,6 +80,7 @@ Apr 14 16:17:02 nrmbirdringing CRON[11111]: pam_unix(cron:session): session clos
 
 ## Running the refresh-swedishbirdrecoveries.sh-script
 
+```
 To try out the bundled shiny web application examples:
 runShinyApp()
     
@@ -93,6 +94,7 @@ Backtrace:
  5.         └─dplyr:::glubort(...)
 Execution halted
 shiny
+```
 
 ## hot fix for the update script
 
@@ -101,3 +103,5 @@ shiny
 3. > install.packages("dplyr") 
 
 ***
+
+1. ./refresh-swedishbirdrecoveries.sh >> ./refresh-swedishbirdrecoveries.log 2>&1 
