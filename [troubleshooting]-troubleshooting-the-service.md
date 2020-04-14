@@ -111,7 +111,7 @@ shiny
 
 ***
 
-**after running step (5)***
+**after running step 5, should give this log***
 
 ```
 Last update was2017-11-13
