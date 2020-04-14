@@ -27,7 +27,7 @@ shiny           /usr/bin/shiny-server.sh         Up      3838/tcp
 `make logs proxy`
 
 
-## cron service
+## cron
 
 ### cron jobs and cron status
 
@@ -62,3 +62,22 @@ Apr 14 16:17:02 nrmbirdringing CRON[11111]: pam_unix(cron:session): session clos
 
 
 ```
+
+
+# Common error
+
+## Running the refresh-swedishbirdrecoveries.sh-script
+
+To try out the bundled shiny web application examples:
+runShinyApp()
+    
+Error: The dbplyr package is required to communicate with database backends.
+Backtrace:
+    █
+ 1. └─swedishbirdrecoveries::update_data()
+ 2.   └─dplyr::src_sqlite(BIRDS_DB)
+ 3.     └─dplyr::check_dbplyr()
+ 4.       └─dplyr:::check_pkg(...)
+ 5.         └─dplyr:::glubort(...)
+Execution halted
+shiny
