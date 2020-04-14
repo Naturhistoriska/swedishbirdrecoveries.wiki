@@ -13,3 +13,11 @@ docker-compose -f docker-compose.prod.yml ps
 jwilder-proxy   /app/docker-entrypoint.sh  ...   Up      0.0.0.0:443->443/tcp, 0.0.0.0:80->80/tcp
 shiny           /usr/bin/shiny-server.sh         Up      3838/tcp
 ```
+
+## Check the logs for the service
+
+### for Shiny
+`make logs`
+
+### for proxy
+`make logs proxy`
