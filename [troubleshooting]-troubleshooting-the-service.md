@@ -78,6 +78,8 @@ Apr 14 16:17:02 nrmbirdringing CRON[11111]: pam_unix(cron:session): session clos
 ```
 ## the csv-file fetched, stored in the shiny-container 
 
+Check the datastamp on the file /tmp/recoveries.csv
+
 ``` 
 $ docker exec -it shiny bash
 root@3c82e89e4ebf:/# ls -ali /tmp
@@ -90,7 +92,7 @@ total 76864
 1593511 drwx------ 2 shiny shiny     4096 Apr 14 15:13 RtmpsGVOx0
 root@3c82e89e4ebf:/# 
 
-``
+```
 
 # Common error
 
