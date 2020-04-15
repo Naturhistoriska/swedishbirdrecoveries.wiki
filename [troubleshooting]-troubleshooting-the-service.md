@@ -162,9 +162,11 @@ This warning is displayed only once per session.
 
 # System logs
 
-`ll /var/log`
+1. `ll /var/log`
+2. `less /var/log/syslog` : [Shift]+[g] -> to the end of the log
+3. `tail -f /var/log/syslog` : f for follow
 
-## with dmesg
+**Viewing logs with dmesg**
 
 `dmesg less`
 
