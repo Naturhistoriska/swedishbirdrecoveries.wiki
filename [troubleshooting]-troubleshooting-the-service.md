@@ -48,7 +48,7 @@ The root-user runs the following script at 04:00 (se `su crontab -l`) <p>
 1. /home/ingierli/repo/swedishbirdrecoveries/docker-compose/bin/refresh-swedishbirdrecoveries.sh
 2. creates the log : refresh-swedishbirdrecoveries.log
 
-So a **'smell'** is: if you cannot find a log `refresh-swedishbirdrecoveries.log` with a datestamp from today, then the script did not run for some reason .... 
+So a **'smell'** is: if you cannot find a log `refresh-swedishbirdrecoveries.log` with a **datestamp** from today, then the script did not run for some reason .... 
 
 ***
 1. Is the cron-deamon service running ?
@@ -76,7 +76,21 @@ Apr 14 16:17:02 nrmbirdringing CRON[11111]: pam_unix(cron:session): session open
 Apr 14 16:17:02 nrmbirdringing CRON[11112]: (root) CMD (   cd / && run-parts --report /etc/cron.hourly)
 Apr 14 16:17:02 nrmbirdringing CRON[11111]: pam_unix(cron:session): session closed for user root
 ```
+## the csv-file fetched, stored in the shiny-container 
 
+``` 
+$ docker exec -it shiny bash
+root@3c82e89e4ebf:/# ls -ali /tmp
+total 76864
+1211160 drwxrwxrwt 1 root  root      4096 Apr 15 07:44 .
+1211267 drwxr-xr-x 1 root  root      4096 Apr  7 15:55 ..
+1593422 -rw-r--r-- 1 root  root  78682933 Apr 15 02:00 recoveries.csv
+1593423 drwx------ 2 shiny shiny     4096 Apr 15 07:44 RtmpcbUkh5
+1593429 drwx------ 2 shiny shiny     4096 Apr 14 15:06 Rtmpj6AJ3H
+1593511 drwx------ 2 shiny shiny     4096 Apr 14 15:13 RtmpsGVOx0
+root@3c82e89e4ebf:/# 
+
+``
 
 # Common error
 
