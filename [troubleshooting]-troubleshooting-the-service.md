@@ -160,4 +160,15 @@ This warning is displayed only once per session.
 
 ***
 
+# System logs
 
+`ll /var/log`
+
+## with dmesg
+
+`dmesg less`
+
+## space
+
+1. `df -h`
+2. `df -h /boot`
