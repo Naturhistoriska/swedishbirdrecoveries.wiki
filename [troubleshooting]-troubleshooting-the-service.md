@@ -29,6 +29,8 @@ shiny           /usr/bin/shiny-server.sh         Up      3838/tcp
 
 ## cron and the update script
 
+runs `./refresh-swedishbirdrecoveries.sh >> ./refresh-swedishbirdrecoveries.log 2>&1`
+
 ##  The update script
 
 **refresh-swedishbirdrecoveries.sh** 
