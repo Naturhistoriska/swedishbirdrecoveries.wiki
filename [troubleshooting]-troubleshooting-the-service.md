@@ -98,7 +98,7 @@ Execution halted
 shiny
 ```
 
-## hot fix for the update script 
+# hot fix for the update script 
 The update_data.R is dependent on the dbplyr-package , which is not installed <p>
 
 1. docker exec -it shiny bash
@@ -144,4 +144,4 @@ This warning is displayed only once per session.
 
 ***
 
-1. ./refresh-swedishbirdrecoveries.sh >> ./refresh-swedishbirdrecoveries.log 2>&1 
+
