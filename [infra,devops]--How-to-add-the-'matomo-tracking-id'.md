@@ -53,3 +53,7 @@ https://archive.org/details/screenshot20200416geolocationadministrationmatomo
 
 
 ![Matomo Admin](https://ia801405.us.archive.org/17/items/screenshot20200416geolocationadministrationmatomo1/Screenshot_2020-04-16%20Geolocation%20-%20Administration%20-%20Matomo%281%29.png)
+
+and then :
+
+![mark the correct radiobutton](https://ia601509.us.archive.org/28/items/screenshot20200416geolocationadministrationmatomo2/Screenshot_2020-04-16%20Geolocation%20-%20Administration%20-%20Matomo%282%29.png)
