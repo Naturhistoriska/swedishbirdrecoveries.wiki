@@ -52,4 +52,4 @@ https://archive.org/details/screenshot20200416geolocationadministrationmatomo
 [Follow this advice](https://archive.org/details/screenshot20200416matomoforums)
 
 
-![Matomo Admin](https://archive.org/details/screenshot20200416geolocationadministrationmatomo1)
+![Matomo Admin](https://ia801405.us.archive.org/17/items/screenshot20200416geolocationadministrationmatomo1/Screenshot_2020-04-16%20Geolocation%20-%20Administration%20-%20Matomo%281%29.png)
