@@ -14,3 +14,16 @@ the javascript-snippet should go into the `birdrecoveries/ui.R`
 ## Geolocation
 
 Q&A in the [Matomo-forum](https://web.archive.org/save/https://forum.matomo.org/t/matomo-and-geolocation-getting-the-location-wrong-from-my-linux-machine/36934) 
+
+```
+ Lukas (Lukas Winkler) April 16, 2020, 9:50am #2
+
+Hi,
+
+As long as you have not set up GeoIP, Matomo can only guess the location and therefore maps the language of the browser roughly to a country.
+
+So you have to go to the System->Geolocation settings on the admin page and set up which geolocation database should be downloaded. The default is the DB-IP and while it is a bit imprecise, it it free and licenced und a creative commons license.
+
+You can also use the free maxmind db, but for this you need to sign up and agree to their strict license terms.
+
+```
