@@ -50,3 +50,6 @@ https://archive.org/details/screenshot20200416geolocationadministrationmatomo
 
 #### Geolocate, suggestion from Lukas Winkler
 [Follow this advice](https://archive.org/details/screenshot20200416matomoforums)
+
+
+![Matomo Admin](https://archive.org/details/screenshot20200416geolocationadministrationmatomo1)
