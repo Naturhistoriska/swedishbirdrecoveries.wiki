@@ -47,3 +47,6 @@ https://www.maxmind.com/en/geolite2/eula
 
 se även här (frågan ställd i matomo-forum 2020-04-16) : <p>
 https://archive.org/details/screenshot20200416geolocationadministrationmatomo
+
+#### Geolocate, suggestion from Lukas Winkler
+[Follow this advice](https://archive.org/details/screenshot20200416matomoforums)
