@@ -27,3 +27,23 @@ So you have to go to the System->Geolocation settings on the admin page and set 
 You can also use the free maxmind db, but for this you need to sign up and agree to their strict license terms.
 
 ```
+
+### Geolocate
+https://matomo.org/docs/geo-locate/ 
+
+1. vänstermenyn
+2. geolocation
+
+Svar i matmo-forum 2020-04-16 ::
+
+```
+Maxmind put the free databases behind a login and another license starting this year:
+
+https://dev.maxmind.com/geoip/geoip2/geolite2/
+
+Here are the license agreements:
+https://www.maxmind.com/en/geolite2/eula 
+```
+
+se även här (frågan ställd i matomo-forum 2020-04-16) : <p>
+https://archive.org/details/screenshot20200416geolocationadministrationmatomo
