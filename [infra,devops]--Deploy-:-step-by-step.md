@@ -13,10 +13,9 @@
 the dockerfile fetches the code from github.com-repo (Naturhistoriska/swedishbirdrecoveries)
 1. `RUN sudo su - -c "R -e \"devtools::install_github('Naturhistoriska/swedishbirdrecoveries')\"" `
 
-## using 'antoher'-branch ?
+## using a different branch ?
 1. RUN sudo su - -c "R -e \"devtools::install_github('Naturhistoriska/swedishbirdrecoveries', ref = 'branchname')\""`
 
-
-ref = 'master' 
+ie. -> ref = 'dev' 
 
 
