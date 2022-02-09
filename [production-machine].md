@@ -10,7 +10,7 @@ Release:	18.04
 Codename:	bionic
 ```
 
-## Todos.
+## Todos
 
 1. [ ] creata a new user
 2. [ ] move the repos to that user.
@@ -37,7 +37,8 @@ Codename:	bionic
 
 #### nginx-proxy and the SSL-cert
 - /home/ingierli/repos/swedishbirdrecoveries/docker-compose/certs 
-- 
+- this directory holds 2 files (1) xx.crt and (2) xx.key
+
 
 ### matomo
 
