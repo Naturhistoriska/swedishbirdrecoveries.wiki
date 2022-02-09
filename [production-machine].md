@@ -31,9 +31,13 @@ Codename:	bionic
 
 ## applications
 
-### birdrecoveries and proxy
+### birdrecoveries and nginx-proxy
 
-/home/<user>/repos/swedishbirdrecoveries
+`/home/<user>/repos/swedishbirdrecoveries`
+
+#### nginx-proxy and the SSL-cert
+- /home/ingierli/repos/swedishbirdrecoveries/docker-compose/certs 
+- 
 
 ### matomo
 
